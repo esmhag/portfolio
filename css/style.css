@@ -263,7 +263,7 @@ body {
    Desktop: heading / 16:9 full width / two 4:5 side by side / 16:9 full width
    Mobile:  heading / four 16:9 cards stacked (all the stairs image)
    Hover ("16:9 hover"): navy 40% overlay with "Projektnamn →" centred,
-   Link L, colour text/primary, 20px gap between text and arrow.
+   Link L, colour text/light, 20px gap between text and arrow.
    ========================================================================== */
 
 .projects__heading {
@@ -282,7 +282,7 @@ body {
   aspect-ratio: 1920 / 1080;
   border-radius: var(--radius);
   background-color: #d9d9d9;
-  color: var(--color-text);
+  color: var(--color-light);
   text-decoration: none;
 }
 
