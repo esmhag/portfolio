@@ -539,9 +539,8 @@ body {
    Own grid: 10px gaps, no outer padding.
    Desktop (12 cols): CONTACT ME (230.4px box) / mail cols 5–8 / phone cols 5–8 /
                       Instagram + Linkedin spread across cols 4–9.
-   Mobile (6 cols):   CONTACT ME on two lines / mail and phone full width,
-                      centred / Instagram and Linkedin cols 2–5 on separate rows.
-                      (Figma starts the phone at col 2; centred on request.)
+   Mobile (6 cols):   CONTACT ME on two lines / mail and phone centred /
+                      Instagram and Linkedin cols 2–5 on separate rows.
    Every item has 10px padding. Link hover: text/secondary (#9c9cb0).
    ========================================================================== */
 
