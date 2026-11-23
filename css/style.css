@@ -154,7 +154,7 @@ main:focus {
 .site-nav__brand:hover,
 .site-nav__link:hover,
 .site-nav__toggle:hover {
-  color: var(--color-bubble-gum);
+  color: var(--color-bubble-gum); /* Figma: Link navigation, State=Hover */
 }
 
 .site-nav :focus-visible {
@@ -581,7 +581,7 @@ main:focus {
                       Instagram + Linkedin spread across cols 4–9.
    Mobile (6 cols):   CONTACT ME on two lines / mail and phone centred /
                       Instagram and Linkedin cols 2–5 on separate rows.
-   Every item has 10px padding. Link hover: text/secondary (#9c9cb0).
+   Every item has 10px padding. Link hover: hot pink (Figma: Link, State=Hover).
    ========================================================================== */
 
 .contact {
@@ -652,7 +652,7 @@ main:focus {
 .contact__mail:hover,
 .contact__tel:hover,
 .contact__link:hover {
-  color: #9c9cb0; /* text/secondary, from the Link hover state */
+  color: var(--color-hot-pink); /* Figma: Link, State=Hover */
 }
 
 @media (min-width: 768px) {
