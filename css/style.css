@@ -174,5 +174,92 @@ body {
 }
 
 /* ==========================================================================
+   Hero (Figma: Blocks / Header)
+   Desktop 427px high: name (Subheading) / PORTFOLIO (Big heading, Anton) /
+   tagline (Subheading, bubble gum, 60px box). Image with two overlays:
+   bubble gum 20% and navy 40%.
+   Mobile 355px high: same order, plus a 100px empty row under the tagline.
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--color-light);
+}
+
+.hero__image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  /* Temporary framing until the original photo from Figma is in place */
+  object-position: 44% 0%;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgb(8 8 58 / 0.4), rgb(8 8 58 / 0.4)),
+    linear-gradient(rgb(255 207 210 / 0.2), rgb(255 207 210 / 0.2));
+}
+
+.hero__heading {
+  display: contents; /* name and PORTFOLIO sit directly in the grid */
+}
+
+.hero__name,
+.hero__title,
+.hero__tagline {
+  grid-column: 1 / -1;
+  align-self: start;
+}
+
+.hero__name,
+.hero__tagline {
+  font-size: var(--fs-subheading);
+  font-weight: 700;
+  line-height: normal;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-big-heading);
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero__tagline {
+  color: var(--color-bubble-gum);
+  /* Mobile: the design has an empty 100px row (+16px gap) below */
+  margin-bottom: calc(100px + var(--grid-gap));
+}
+
+@media (min-width: 768px) {
+  .hero__image {
+    object-position: 50% 50%;
+  }
+
+  .hero__name,
+  .hero__title,
+  .hero__tagline {
+    grid-column: 1 / span 7;
+  }
+
+  .hero__tagline {
+    min-height: 60px;
+    margin-bottom: 0;
+  }
+}
+
+/* ==========================================================================
    Sections – filled in step by step (see PLAN.md)
    ========================================================================== */
