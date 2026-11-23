@@ -46,3 +46,11 @@
     --grid-columns: 12;
   }
 }
+
+/* Smaller than the 375px design: let the big Anton headings shrink with the
+   screen so PORTFOLIO still fits (88px at 375px = 23.4667vw). */
+@media (max-width: 374.98px) {
+  :root {
+    --fs-big-heading: 23.4667vw;
+  }
+}

@@ -284,6 +284,7 @@ body {
   background-color: #d9d9d9;
   color: var(--color-light);
   text-decoration: none;
+  container-type: inline-size;
 }
 
 .project-card picture {
@@ -316,7 +317,9 @@ body {
   align-items: center;
   gap: 20px;
   padding: 10px;
-  font-size: var(--fs-link-lg);
+  /* Link L, but never wider than the card (9.33% of the card width is
+     exactly 32px on a 343px mobile card) */
+  font-size: min(var(--fs-link-lg), 9.33cqi);
   font-weight: 400;
   line-height: 1;
   white-space: nowrap;
@@ -436,6 +439,8 @@ body {
   display: block;
   overflow: hidden;
   aspect-ratio: 40 / 50;
+  width: 100%;
+  max-width: 437.34px; /* its size on the 1440px design */
   border-radius: var(--radius);
 }
 
@@ -445,7 +450,9 @@ body {
   object-fit: cover;
 }
 
-@media (min-width: 768px) {
+/* Between 768 and 1023px the five-column text gets too narrow, so the
+   stacked layout is kept until 1024px. */
+@media (min-width: 1024px) {
   .about {
     grid-template-rows: auto auto;
   }
@@ -510,7 +517,7 @@ body {
   line-height: normal;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .skills__heading {
     grid-column: 1 / span 4;
     grid-row: 1;
