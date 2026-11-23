@@ -1,0 +1,48 @@
+/*
+ * Design tokens from Figma (variables on the Startsida page).
+ * Two breakpoints exist in Figma: mobile 375px and desktop 1440px.
+ * Sizes that differ between them scale linearly between 375 and 1440px:
+ *   clamp(mobile, mobile + (desktop - mobile) * (100vw - 375px) / 1065, desktop)
+ */
+:root {
+  /* Colours */
+  --color-bg: #f8f2f5;            /* background/primary */
+  --color-text: #08083a;          /* text/primary */
+  --color-light: #f8f2f5;         /* text/light, text/white picture, text/Button */
+  --color-hot-pink: #ed369e;      /* background/Hot pink, text/Hot pink */
+  --color-bubble-gum: #ffcfd2;    /* text/Bubbel gum */
+  --color-overlay: #08083a66;     /* background/Tranceparency picture */
+
+  /* Font families */
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Font sizes (mobile 375 → desktop 1440) */
+  --fs-big-heading: clamp(88px, calc(88px + 112 * (100vw - 375px) / 1065), 200px);
+  --fs-link-lg: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
+  --fs-big-text: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
+  --fs-subheading: clamp(24px, calc(24px + 8 * (100vw - 375px) / 1065), 32px);
+  --fs-body: clamp(20px, calc(20px + 4 * (100vw - 375px) / 1065), 24px);
+  --fs-link-sm: clamp(20px, calc(20px + 4 * (100vw - 375px) / 1065), 24px);
+
+  /* Grid: 6 columns on mobile, 12 on desktop */
+  --grid-columns: 6;
+  --grid-margin: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
+  --grid-gap: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
+  --grid-max-width: 1440px;
+
+  /* Corners */
+  --radius: clamp(4px, calc(4px + 4 * (100vw - 375px) / 1065), 8px);
+  --radius-pill: 100px;
+
+  /* Button */
+  --button-gap: clamp(10px, calc(10px + 10 * (100vw - 375px) / 1065), 20px);
+  --button-padding-x: clamp(15px, calc(15px + 5 * (100vw - 375px) / 1065), 20px);
+  --button-padding-y: clamp(10px, calc(10px + 10 * (100vw - 375px) / 1065), 20px);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --grid-columns: 12;
+  }
+}
