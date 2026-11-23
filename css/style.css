@@ -54,15 +54,21 @@ body {
    ========================================================================== */
 
 .site-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 64px;
-  padding: var(--grid-margin);
   background-color: var(--color-hot-pink);
   color: var(--color-light);
   font-family: var(--font-body);
   font-weight: 400;
   line-height: 1;
+}
+
+/* Content stops at 1440px; the pink background runs edge to edge */
+.site-nav__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  max-width: var(--grid-max-width);
+  margin-inline: auto;
+  padding: var(--grid-margin);
 }
 
 .site-nav__bar {
@@ -122,7 +128,7 @@ body {
 }
 
 /* Mobile, menu closed (JS on): hide the links */
-.js .site-nav:not(.is-open) {
+.js .site-nav:not(.is-open) .site-nav__inner {
   gap: 0;
 }
 
@@ -146,8 +152,8 @@ body {
 
 /* Desktop: everything on one row, links small and inline */
 @media (min-width: 768px) {
-  .site-nav,
-  .js .site-nav:not(.is-open) {
+  .site-nav__inner,
+  .js .site-nav:not(.is-open) .site-nav__inner {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
