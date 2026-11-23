@@ -528,5 +528,116 @@ body {
 }
 
 /* ==========================================================================
+   Contact (Figma: Blocks / Contact section)
+   Own grid: 10px gaps, no outer padding.
+   Desktop (12 cols): CONTACT ME (230.4px box) / mail cols 5–8 / phone cols 5–8 /
+                      Instagram + Linkedin spread across cols 4–9.
+   Mobile (6 cols):   CONTACT ME on two lines / mail full width / phone from
+                      col 2 / Instagram and Linkedin cols 2–5 on separate rows.
+   Every item has 10px padding. Link hover: text/secondary (#9c9cb0).
+   ========================================================================== */
+
+.contact {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: var(--grid-max-width);
+  margin-inline: auto;
+  color: var(--color-text);
+  font-weight: 400;
+}
+
+.contact__heading {
+  grid-column: 1 / -1;
+  font-family: var(--font-display);
+  font-size: var(--fs-big-heading);
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.contact__item {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  font-size: var(--fs-big-text);
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.contact__item--tel {
+  grid-column: 2 / span 4;
+  justify-self: start;
+}
+
+.contact__mail,
+.contact__tel,
+.contact__link {
+  transition: color 0.15s ease;
+}
+
+.contact__mail {
+  text-decoration: underline;
+  text-underline-position: from-font;
+  text-decoration-thickness: from-font;
+}
+
+.contact__tel {
+  text-decoration: none;
+}
+
+.contact__links {
+  display: contents;
+}
+
+.contact__link-item {
+  grid-column: 2 / span 4;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.contact__link {
+  font-size: var(--fs-link-lg);
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.contact__mail:hover,
+.contact__tel:hover,
+.contact__link:hover {
+  color: #9c9cb0; /* text/secondary, from the Link hover state */
+}
+
+@media (min-width: 768px) {
+  .contact__heading {
+    /* Figma's text box is 230.4px high for 200px text */
+    height: calc(var(--fs-big-heading) * 1.152);
+  }
+
+  .contact__item,
+  .contact__item--tel {
+    grid-column: 5 / span 4;
+    justify-self: stretch;
+    line-height: 1.2084; /* 58px at 48px, as Figma renders "auto" */
+  }
+
+  .contact__links {
+    grid-column: 4 / span 6;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  .contact__link-item {
+    padding: 0;
+  }
+}
+
+/* ==========================================================================
    Sections – filled in step by step (see PLAN.md)
    ========================================================================== */

@@ -16,6 +16,9 @@ Två designer finns: **desktop 1440px** och **mobil 375px**. Mellan dem skalar l
 | Projektkort (uppifrån) | Spår, Populär, Aja Baja Cancer, Essave – namnet visas i hover-läget. |
 | Bilder på mobil | Exakt som mobil-Figma: trappbilden fyra gånger. |
 | Menyns logik | Liten JavaScript-fil (aria-expanded, Esc stänger). |
+| Bredare än 1440px | Innehållet stannar vid 1440px och centreras, bakgrunder går kant i kant. |
+| Hero-bild | Exporterad från Figma (desktop + mobil) med överlägget inbakat. |
+| Kontaktlänkar | instagram.com/esmehagel, linkedin.com/in/esmhag – Linkedin visas även på mobil. |
 
 ## Designtokens (från Figma)
 
@@ -56,5 +59,4 @@ assets/
 
 ## Öppna punkter
 
-- Instagram- och Linkedin-URL:er behövs (platshållare `#` tills vidare).
 - Undersidorna (Om mig + fyra projekt) är tomma i Figma – steg 11 startar när de är designade.
