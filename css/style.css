@@ -300,10 +300,12 @@ main:focus {
 
 /* ==========================================================================
    Projects Grid (Figma: Blocks / Projects Grid + Cards / Media Card)
-   Desktop: heading / 16:9 full width / two 4:5 side by side / 16:9 full width
-   Mobile:  heading / four 16:9 cards stacked (all the stairs image)
-   Hover ("16:9 hover"): navy 40% overlay with "Projektnamn →" centred,
-   Link L, colour text/light, 20px gap between text and arrow.
+   Desktop: heading / 16:9 full width / two 4:5 side by side / 16:9 full width.
+            Hover ("16:9 hover"): navy 40% overlay with "Projektnamn →"
+            centred, Link L, text/light, 20px gap between text and arrow.
+   Mobile:  heading / four 16:9 cards stacked (all the stairs image), each with
+            its name below ("Text projekt", mobile variant): Link S, navy,
+            10px padding, 20px gap to the arrow, 16px below the image.
    ========================================================================== */
 
 .projects__heading {
@@ -315,15 +317,23 @@ main:focus {
 }
 
 .project-card {
-  position: relative;
   grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--grid-gap);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.project-card__media {
+  position: relative;
   display: block;
+  width: 100%;
   overflow: hidden;
   aspect-ratio: 1920 / 1080;
   border-radius: var(--radius);
   background-color: #d9d9d9;
-  color: var(--color-light);
-  text-decoration: none;
   container-type: inline-size;
 }
 
@@ -338,34 +348,21 @@ main:focus {
   object-fit: cover;
 }
 
-/* Hover state: overlay + centred project name */
-.project-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: var(--color-overlay);
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-
-.project-card__label {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  z-index: 1;
-  display: flex;
+/* Mobile: the name under the image */
+.project-card__caption {
+  display: inline-flex;
   align-items: center;
   gap: 20px;
   padding: 10px;
-  /* Link L, but never wider than the card (9.33% of the card width is
-     exactly 32px on a 343px mobile card) */
-  font-size: min(var(--fs-link-lg), 9.33cqi);
+  font-size: var(--fs-link-sm);
   font-weight: 400;
   line-height: 1;
   white-space: nowrap;
-  transform: translate(-50%, -50%);
-  opacity: 0;
-  transition: opacity 0.2s ease;
+  transition: color 0.15s ease;
+}
+
+.project-card:hover .project-card__caption {
+  color: var(--color-hot-pink);
 }
 
 .project-card__arrow {
@@ -379,17 +376,70 @@ main:focus {
   stroke-linejoin: round;
 }
 
-.project-card:hover::after,
-.project-card:focus-visible::after,
-.project-card:hover .project-card__label,
-.project-card:focus-visible .project-card__label {
-  opacity: 1;
+/* Desktop hover state: overlay + centred project name (hidden on mobile) */
+.project-card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-overlay);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.project-card__label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: none;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  color: var(--color-light);
+  /* Link L, but never wider than the card */
+  font-size: min(var(--fs-link-lg), 9.33cqi);
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
 
 @media (min-width: 768px) {
+  .project-card {
+    display: block;
+  }
+
   .project-card--tall {
     grid-column: span 6;
+  }
+
+  .project-card--tall .project-card__media {
     aspect-ratio: 40 / 50;
+  }
+
+  /* The name moves into the hover overlay; screen readers still get it */
+  .project-card__caption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .project-card__label {
+    display: flex;
+  }
+
+  .project-card:hover .project-card__media::after,
+  .project-card:focus-visible .project-card__media::after,
+  .project-card:hover .project-card__label,
+  .project-card:focus-visible .project-card__label {
+    opacity: 1;
   }
 }
 
