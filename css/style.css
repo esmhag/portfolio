@@ -351,5 +351,129 @@ body {
 }
 
 /* ==========================================================================
+   Button (Figma: Cards & links / Button)
+   Pill, hot pink, Link S text + 45×24 arrow.
+   Hover: 2px bubble gum border, text and arrow bubble gum.
+   ========================================================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--button-gap);
+  padding: var(--button-padding-y) var(--button-padding-x);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-hot-pink);
+  color: var(--color-light);
+  font-size: var(--fs-link-sm);
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button__arrow {
+  flex: none;
+  width: 45.383px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.button:hover,
+.button:focus-visible {
+  color: var(--color-bubble-gum);
+  /* Inside border, so the button doesn't grow */
+  box-shadow: inset 0 0 0 2px var(--color-bubble-gum);
+}
+
+/* ==========================================================================
+   About me (Figma: Blocks / About me)
+   Desktop: two auto rows. Row 1: heading + text (cols 1–5, bottom aligned).
+            Row 2: button (top aligned). Portrait 4:5 in cols 9–12 spans both
+            rows, so its extra height is shared between the rows – exactly
+            like the Figma grid.
+   Mobile:  portrait first, then heading, text and button with 24px gaps.
+   ========================================================================== */
+
+.about__text,
+.about__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  color: var(--color-text);
+}
+
+.about__text {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+.about__heading {
+  font-size: var(--fs-subheading);
+  font-weight: 700;
+  line-height: normal;
+}
+
+.about__body {
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: normal;
+}
+
+.about__body p + p {
+  margin-top: 1lh; /* one empty line between the paragraphs, as in Figma */
+}
+
+.about__portrait {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 40 / 50;
+  border-radius: var(--radius);
+}
+
+.about__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .about {
+    grid-template-rows: auto auto;
+  }
+
+  .about__text {
+    display: contents; /* intro and button become grid items */
+  }
+
+  .about__intro {
+    grid-column: 1 / span 5;
+    grid-row: 1;
+    align-self: end;
+    gap: var(--grid-gap);
+  }
+
+  .about__button {
+    grid-column: 1 / span 5;
+    grid-row: 2;
+    justify-self: start;
+    align-self: start;
+  }
+
+  .about__portrait {
+    grid-column: 9 / span 4;
+    grid-row: 1 / span 2;
+  }
+}
+
+/* ==========================================================================
    Sections – filled in step by step (see PLAN.md)
    ========================================================================== */

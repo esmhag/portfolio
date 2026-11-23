@@ -88,8 +88,26 @@
       </a>
     </section>
 
-    <!-- About me (step 5) -->
-    <section class="about" id="about"></section>
+    <!-- About me -->
+    <section class="about grid" id="about" aria-labelledby="about-heading">
+      <div class="about__text">
+        <div class="about__intro">
+          <h2 class="about__heading" id="about-heading">About me</h2>
+          <div class="about__body">
+            <p>I love creating things, whether it's experimenting with graphic and digital design, photography, illustration or exploring new ideas.</p>
+            <p>I'm especially drawn to colours, branding and the little details that bring a concept to life.</p>
+          </div>
+        </div>
+        <a class="button about__button" href="#">
+          Read more
+          <svg class="button__arrow" viewBox="0 0 46 24" aria-hidden="true"><path d="M1 12h43M33 1l11 11-11 11"/></svg>
+        </a>
+      </div>
+      <picture class="about__portrait">
+        <source media="(min-width: 768px)" srcset="assets/images/portratt.jpg" width="437" height="547">
+        <img src="assets/images/portratt-mobil.jpg" alt="Portrait of Esmeralda Hagelberg" width="343" height="429" loading="lazy">
+      </picture>
+    </section>
 
     <!-- Kompetenser (step 6) -->
     <section class="skills"></section>
