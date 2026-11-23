@@ -18,6 +18,7 @@ Två designer finns: **desktop 1440px** och **mobil 375px**. Mellan dem skalar l
 | Menyns logik | Liten JavaScript-fil (aria-expanded, Esc stänger). |
 | Bredare än 1440px | Innehållet stannar vid 1440px och centreras, bakgrunder går kant i kant. |
 | Hero-bild | Exporterad från Figma (desktop + mobil) med överlägget inbakat. |
+| Telefonnummer på mobil | Centrerat (Figma börjar det i kolumn 2). |
 | Kontaktlänkar | instagram.com/esmehagel, linkedin.com/in/esmhag – Linkedin visas även på mobil. |
 
 ## Designtokens (från Figma)

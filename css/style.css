@@ -539,8 +539,9 @@ body {
    Own grid: 10px gaps, no outer padding.
    Desktop (12 cols): CONTACT ME (230.4px box) / mail cols 5–8 / phone cols 5–8 /
                       Instagram + Linkedin spread across cols 4–9.
-   Mobile (6 cols):   CONTACT ME on two lines / mail full width / phone from
-                      col 2 / Instagram and Linkedin cols 2–5 on separate rows.
+   Mobile (6 cols):   CONTACT ME on two lines / mail and phone full width,
+                      centred / Instagram and Linkedin cols 2–5 on separate rows.
+                      (Figma starts the phone at col 2; centred on request.)
    Every item has 10px padding. Link hover: text/secondary (#9c9cb0).
    ========================================================================== */
 
@@ -573,11 +574,6 @@ body {
   font-size: var(--fs-big-text);
   line-height: normal;
   white-space: nowrap;
-}
-
-.contact__item--tel {
-  grid-column: 2 / span 4;
-  justify-self: start;
 }
 
 .contact__mail,
@@ -626,10 +622,8 @@ body {
     height: calc(var(--fs-big-heading) * 1.152);
   }
 
-  .contact__item,
-  .contact__item--tel {
+  .contact__item {
     grid-column: 5 / span 4;
-    justify-self: stretch;
     line-height: 1.2084; /* 58px at 48px, as Figma renders "auto" */
   }
 
