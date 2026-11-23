@@ -52,8 +52,9 @@ assets/
 8. **Responsivitet mellan brytpunkterna** – flytande typografi med `clamp()`, kontroll vid 375, 768, 1024, 1440 och bredare skärmar.
 9. **Pixeljämförelse & finputs** – jämför mot Figma-skärmdumpar vid 375 och 1440, justera avstånd/storlekar, tillgänglighet (alt-texter, fokusmarkering, kontrast), validera HTML/CSS.
 10. **Publicering** – pusha till GitHub (och ev. GitHub Pages) när kontot är kopplat.
+11. **Undersidor** – byggs när de är designade i Figma: *Om mig* (`om-mig.html`) och projektsidorna *Spår*, *Populär*, *Aja Baja Cancer* och *Essave*. Varje sida återanvänder navigation, footer/kontakt och tokens från startsidan; nya komponenter (t.ex. *Text Section*, *Gallery Slider*, *Link Wide* som redan finns i Components) läggs i `style.css`. Länkarna på startsidan kopplas om från `#` till respektive sida. En commit per sida.
 
 ## Öppna punkter
 
 - Instagram- och Linkedin-URL:er behövs (platshållare `#` tills vidare).
-- Undersidorna (Om mig + fyra projekt) är tomma i Figma – byggs när de är designade.
+- Undersidorna (Om mig + fyra projekt) är tomma i Figma – steg 11 startar när de är designade.
