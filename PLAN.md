@@ -12,7 +12,7 @@ Två designer finns: **desktop 1440px** och **mobil 375px**. Mellan dem skalar l
 | Omfattning | Bara startsidan. Länkar till projekt/Om mig pekar på `#` tills undersidorna är designade. |
 | Repo | Skapas lokalt nu, pushas till GitHub när kontot är kopplat. |
 | Mobilmeny | Följer Figma-komponenten *Navigation / Mobile / Open=True* (rosa panel, stora länkar, X-ikon). |
-| Innehållsskillnader | Samma innehåll på båda: desktopens text (**Education**, ingen After Effects, Instagram + Linkedin). |
+| Innehållsskillnader | Samma innehåll på båda: Education, Indesign (ingen After Effects), Instagram + Linkedin – nu även uppdaterat i Figma. |
 | Projektkort (uppifrån) | Spår, Populär, Aja Baja Cancer, Essave – namnet visas i hover-läget. |
 | Bilder på mobil | Exakt som mobil-Figma: trappbilden fyra gånger. |
 | Menyns logik | Liten JavaScript-fil (aria-expanded, Esc stänger). |
