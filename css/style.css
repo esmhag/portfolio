@@ -182,9 +182,10 @@ body {
 /* ==========================================================================
    Hero (Figma: Blocks / Header)
    Desktop 427px high: name (Subheading) / PORTFOLIO (Big heading, Anton) /
-   tagline (Subheading, bubble gum, 60px box). Image with two overlays:
-   bubble gum 20% and navy 40%.
+   tagline (Subheading, bubble gum, 60px box).
    Mobile 355px high: same order, plus a 100px empty row under the tagline.
+   The images are exported from Figma at exactly 1440×427 and 375×355 with
+   the overlays (bubble gum 20% + navy 40%) already baked in.
    ========================================================================== */
 
 .hero {
@@ -202,18 +203,8 @@ body {
   height: 100%;
   max-width: none;
   object-fit: cover;
-  /* Temporary framing until the original photo from Figma is in place */
-  object-position: 44% 0%;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    linear-gradient(rgb(8 8 58 / 0.4), rgb(8 8 58 / 0.4)),
-    linear-gradient(rgb(255 207 210 / 0.2), rgb(255 207 210 / 0.2));
+  /* Exact at 375px; on wider phones keep the girl (bottom) in view */
+  object-position: 50% 100%;
 }
 
 .hero__heading {
@@ -251,7 +242,8 @@ body {
 
 @media (min-width: 768px) {
   .hero__image {
-    object-position: 50% 50%;
+    /* Exact at 1440px; when narrower, crop from the left to keep the girl */
+    object-position: 100% 50%;
   }
 
   .hero__name,

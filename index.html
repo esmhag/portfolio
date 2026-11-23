@@ -44,7 +44,10 @@
   <main>
     <!-- Hero -->
     <section class="hero" aria-label="Intro">
-      <img class="hero__image" src="assets/images/hero.jpg" alt="" width="1239" height="840" fetchpriority="high">
+      <picture>
+        <source media="(min-width: 768px)" srcset="assets/images/hero-desktop.jpg" width="1440" height="427">
+        <img class="hero__image" src="assets/images/hero-mobile.jpg" alt="" width="375" height="355" fetchpriority="high">
+      </picture>
       <div class="hero__content grid">
         <h1 class="hero__heading">
           <span class="hero__name">Esmeralda Hagelberg</span>
