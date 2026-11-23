@@ -46,6 +46,8 @@ assets/
 
 ## Steg (en commit per steg)
 
+Status: steg 1–9 klara. Steg 10 väntar på design i Figma.
+
 1. **Grund & tokens** – mappstruktur, `index.html`-skelett med semantiska sektioner, reset, CSS-variabler, Google Fonts (Anton + Inter), exportera alla bilder och ikoner från Figma.
 2. **Navigation** – desktop-nav (namn vänster, Projects/About/Contact höger) och mobil-nav med "Meny" → öppen panel + `menu.js`. Länkarnas hover-läge enligt komponenten *Link*.
 3. **Header/hero** – bakgrundsbild med överlägg, "Esmeralda Hagelberg", PORTFOLIO i Anton, "Digital Designer based in Gothenburg" i bubble gum.
@@ -55,9 +57,9 @@ assets/
 7. **Contact** – CONTACT ME i Anton, e-post (mailto), telefon (tel), Instagram + Linkedin.
 8. **Responsivitet mellan brytpunkterna** – flytande typografi med `clamp()`, kontroll vid 375, 768, 1024, 1440 och bredare skärmar.
 9. **Pixeljämförelse & finputs** – jämför mot Figma-skärmdumpar vid 375 och 1440, justera avstånd/storlekar, tillgänglighet (alt-texter, fokusmarkering, kontrast), validera HTML/CSS.
-10. **Publicering** – pusha till GitHub (och ev. GitHub Pages) när kontot är kopplat.
-11. **Undersidor** – byggs när de är designade i Figma: *Om mig* (`om-mig.html`) och projektsidorna *Spår*, *Populär*, *Aja Baja Cancer* och *Essave*. Varje sida återanvänder navigation, footer/kontakt och tokens från startsidan; nya komponenter (t.ex. *Text Section*, *Gallery Slider*, *Link Wide* som redan finns i Components) läggs i `style.css`. Länkarna på startsidan kopplas om från `#` till respektive sida. En commit per sida.
+10. **Undersidor** – byggs när de är designade i Figma: *Om mig* (`om-mig.html`) och projektsidorna *Spår*, *Populär*, *Aja Baja Cancer* och *Essave*. Varje sida återanvänder navigation, footer/kontakt och tokens från startsidan; nya komponenter (t.ex. *Text Section*, *Gallery Slider*, *Link Wide* som redan finns i Components) läggs i `style.css`. Länkarna på startsidan kopplas om från `#` till respektive sida. En commit per sida.
+11. **Publicering** – pusha till GitHub (och ev. GitHub Pages) när kontot är kopplat – sist, när allt (även undersidorna) är helt klart.
 
 ## Öppna punkter
 
-- Undersidorna (Om mig + fyra projekt) är tomma i Figma – steg 11 startar när de är designade.
+- Undersidorna (Om mig + fyra projekt) är tomma i Figma – steg 10 startar när de är designade.
