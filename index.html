@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Esmeralda Hagelberg – Portfolio</title>
+  <meta name="theme-color" content="#ed369e">
   <meta name="description" content="Esmeralda Hagelberg – Digital Designer based in Gothenburg.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,20 +19,22 @@
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <!-- Navigation -->
   <header class="site-nav" id="top">
     <div class="site-nav__inner">
       <div class="site-nav__bar">
         <a class="site-nav__brand" href="#top">Esmeralda Hagelberg</a>
         <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
-          <span class="site-nav__toggle-text">Meny</span>
+          <span class="site-nav__toggle-text" lang="sv">Meny</span>
           <svg class="site-nav__close-icon" width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
             <path d="M1 1l13 13M14 1L1 14"/>
           </svg>
-          <span class="visually-hidden site-nav__close-text">Stäng meny</span>
+          <span class="visually-hidden site-nav__close-text">Close menu</span>
         </button>
       </div>
-      <nav class="site-nav__menu" id="site-menu" aria-label="Huvudmeny">
+      <nav class="site-nav__menu" id="site-menu" aria-label="Main">
         <ul class="site-nav__links">
           <li><a class="site-nav__link" href="#projects">Projects</a></li>
           <li><a class="site-nav__link" href="#about">About</a></li>
@@ -41,7 +44,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <!-- Hero -->
     <section class="hero" aria-label="Intro">
       <picture>
@@ -63,7 +66,7 @@
 
       <a class="project-card project-card--wide" href="#">
         <img class="project-card__image" src="assets/images/projekt-spar.jpg" alt="" width="1376" height="774" loading="lazy">
-        <span class="project-card__label">Spår <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
+        <span class="project-card__label" lang="sv">Spår <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
       </a>
 
       <a class="project-card project-card--tall" href="#">
@@ -71,7 +74,7 @@
           <source media="(min-width: 768px)" srcset="assets/images/projekt-popular.jpg" width="672" height="840">
           <img class="project-card__image" src="assets/images/projekt-spar.jpg" alt="" width="1376" height="774" loading="lazy">
         </picture>
-        <span class="project-card__label">Populär <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
+        <span class="project-card__label" lang="sv">Populär <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
       </a>
 
       <a class="project-card project-card--tall" href="#">
@@ -79,7 +82,7 @@
           <source media="(min-width: 768px)" srcset="assets/images/projekt-aja-baja-cancer.jpg" width="672" height="840">
           <img class="project-card__image" src="assets/images/projekt-spar.jpg" alt="" width="1376" height="774" loading="lazy">
         </picture>
-        <span class="project-card__label">Aja Baja Cancer <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
+        <span class="project-card__label" lang="sv">Aja Baja Cancer <svg class="project-card__arrow" viewBox="0 0 32 17" aria-hidden="true"><path d="M1 8.5h29M23 1.5l7 7-7 7"/></svg></span>
       </a>
 
       <a class="project-card project-card--wide" href="#">
@@ -111,7 +114,7 @@
 
     <!-- Kompetenser -->
     <section class="skills grid" aria-labelledby="skills-heading">
-      <h2 class="skills__heading" id="skills-heading">Kompetenser</h2>
+      <h2 class="skills__heading" id="skills-heading" lang="sv">Kompetenser</h2>
 
       <div class="skills__group skills__group--tools">
         <h3 class="skills__label">Tools</h3>
@@ -127,7 +130,7 @@
         <h3 class="skills__label">Education</h3>
         <ul class="skills__list">
           <li>YRGO - Digital designer</li>
-          <li>NTI - Estetik och media</li>
+          <li>NTI - <span lang="sv">Estetik och media</span></li>
         </ul>
       </div>
     </section>
@@ -144,10 +147,10 @@
     </p>
     <ul class="contact__links">
       <li class="contact__link-item contact__link-item--instagram">
-        <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram</a>
+        <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
       </li>
       <li class="contact__link-item contact__link-item--linkedin">
-        <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin</a>
+        <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin<span class="visually-hidden"> (opens in a new tab)</span></a>
       </li>
     </ul>
   </footer>

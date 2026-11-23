@@ -32,6 +32,34 @@ body {
   outline-offset: 4px;
 }
 
+/* main is focused by the skip link – no ring around the whole page */
+main:focus {
+  outline: none;
+}
+
+/* Hidden until it gets keyboard focus */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  background-color: var(--color-text);
+  color: var(--color-light);
+  font-size: var(--fs-link-sm);
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: none;
+  outline-color: var(--color-light);
+  outline-offset: 2px;
+}
+
 /* ==========================================================================
    Layout: 12-column grid (6 on mobile), from the Figma layout grid
    ========================================================================== */
@@ -133,6 +161,11 @@ body {
 }
 
 .js .site-nav:not(.is-open) .site-nav__menu {
+  display: none;
+}
+
+/* Screen readers hear "Meny" when closed and "Close menu" when open */
+.site-nav:not(.is-open) .site-nav__close-text {
   display: none;
 }
 
