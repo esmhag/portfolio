@@ -475,5 +475,58 @@ body {
 }
 
 /* ==========================================================================
+   Kompetenser (Figma: Blocks / Kompetenser)
+   Desktop: one row – heading cols 1–4, Tools cols 5–8, Education cols 9–12.
+   Mobile:  stacked. Label (hot pink) 16px above its list.
+   ========================================================================== */
+
+.skills {
+  color: var(--color-text);
+  line-height: normal;
+}
+
+.skills__heading {
+  grid-column: 1 / -1;
+  align-self: start;
+  font-size: var(--fs-subheading);
+  font-weight: 700;
+  line-height: normal;
+}
+
+.skills__group {
+  grid-column: 1 / -1;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: var(--fs-body);
+  font-weight: 500;
+}
+
+.skills__label {
+  color: var(--color-hot-pink);
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: normal;
+}
+
+@media (min-width: 768px) {
+  .skills__heading {
+    grid-column: 1 / span 4;
+    grid-row: 1;
+  }
+
+  .skills__group--tools {
+    grid-column: 5 / span 4;
+    grid-row: 1;
+  }
+
+  .skills__group--education {
+    grid-column: 9 / span 4;
+    grid-row: 1;
+  }
+}
+
+/* ==========================================================================
    Sections – filled in step by step (see PLAN.md)
    ========================================================================== */
