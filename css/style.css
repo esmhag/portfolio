@@ -77,7 +77,7 @@ main:focus {
 /* ==========================================================================
    Navigation (Figma: Blocks / Navigation)
    Desktop: 88px high, padding 32px, links gap 16px, Link S 24px
-   Mobile:  52px high, padding 16px, "Meny" toggles an open state where
+   Mobile:  52px high, padding 16px, a hamburger icon toggles an open state where
             the links are Link L (32px), gap 8px, 64px below the bar
    ========================================================================== */
 
@@ -125,6 +125,12 @@ main:focus {
   padding: 12px;
 }
 
+.site-nav__menu-icon {
+  display: block;
+  width: 26.667px;
+  height: 20px;
+}
+
 .site-nav__close-icon {
   display: none;
   width: 15px;
@@ -164,13 +170,14 @@ main:focus {
   display: none;
 }
 
-/* Screen readers hear "Meny" when closed and "Close menu" when open */
-.site-nav:not(.is-open) .site-nav__close-text {
+/* Screen readers hear "Menu" when closed and "Close menu" when open */
+.site-nav:not(.is-open) .site-nav__close-text,
+.site-nav.is-open .site-nav__open-text {
   display: none;
 }
 
-/* Mobile, menu open: show the X instead of "Meny" */
-.site-nav.is-open .site-nav__toggle-text {
+/* Mobile, menu open: show the X instead of the hamburger */
+.site-nav.is-open .site-nav__menu-icon {
   display: none;
 }
 

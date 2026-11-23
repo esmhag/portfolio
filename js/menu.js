@@ -1,4 +1,4 @@
-// Mobile menu: "Meny" opens the link list, the X closes it.
+// Mobile menu: the hamburger icon opens the link list, the X closes it.
 (function () {
   const nav = document.querySelector(".site-nav");
   if (!nav) return;
