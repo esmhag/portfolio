@@ -12,6 +12,7 @@
   --color-hot-pink: #d42585;      /* background/Hot pink, text/Hot pink */
   --color-bubble-gum: #ffcfd2;    /* text/Bubbel gum */
   --color-overlay: #08083a66;     /* background/Tranceparency picture */
+  --color-border: #08083a;        /* border/primary */
 
   /* Font families */
   --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
@@ -19,6 +20,7 @@
 
   /* Font sizes (mobile 375 → desktop 1440) */
   --fs-big-heading: clamp(72px, calc(72px + 128 * (100vw - 375px) / 1065), 200px);
+  --fs-heading1: clamp(64px, calc(64px + 64 * (100vw - 375px) / 1065), 128px); /* text/heading1, Inter Black */
   --fs-link-lg: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
   --fs-big-text: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
   --fs-subheading: clamp(24px, calc(24px + 8 * (100vw - 375px) / 1065), 32px);
@@ -53,5 +55,6 @@
 @media (max-width: 374.98px) {
   :root {
     --fs-big-heading: 19.2vw;
+    --fs-heading1: 17.0667vw; /* 64px at 375px */
   }
 }

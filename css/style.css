@@ -311,7 +311,8 @@ main:focus {
    Desktop: heading / 16:9 full width / two 4:5 side by side / 16:9 full width.
             Hover ("16:9 hover"): navy 40% overlay with "Projektnamn →"
             centred, Link L, text/light, 20px gap between text and arrow.
-   Mobile:  heading / four 16:9 cards stacked (all the stairs image), each with
+   Mobile:  heading / Spår 16:9 / Populär 4:5 / Aja Baja Cancer 4:5 / Essave 16:9,
+            stacked, each with
             its name below ("Text projekt", mobile variant): Link S, navy,
             10px padding, 20px gap to the arrow, 16px below the image.
    ========================================================================== */
@@ -354,6 +355,10 @@ main:focus {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.project-card--tall .project-card__media {
+  aspect-ratio: 40 / 50;
 }
 
 /* Mobile: the name under the image */
@@ -421,10 +426,6 @@ main:focus {
 
   .project-card--tall {
     grid-column: span 6;
-  }
-
-  .project-card--tall .project-card__media {
-    aspect-ratio: 40 / 50;
   }
 
   /* The name moves into the hover overlay; screen readers still get it */
@@ -805,8 +806,8 @@ main:focus {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  /* Mobile: the design ends with an empty 99.13px row */
-  margin-bottom: calc(99.13px + var(--grid-gap));
+  /* Mobile: the design ends with an empty 50px row */
+  margin-bottom: calc(50px + var(--grid-gap));
 }
 
 .programs__group {
@@ -925,6 +926,165 @@ main:focus {
     grid-column: span 6;
     aspect-ratio: 1920 / 1080;
   }
+}
+
+/* ==========================================================================
+   Project pages (popular.html, aja-baja-cancer.html, essave.html)
+   ========================================================================== */
+
+/* Header: project name (Inter Black, text/heading1) + subtitle (Link L) */
+.project-header {
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.project-header__title {
+  grid-column: 1 / -1;
+  font-size: var(--fs-heading1);
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.project-header__subtitle {
+  grid-column: 1 / -1;
+  font-size: var(--fs-link-lg);
+  font-weight: 400;
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  .project-header__title {
+    grid-column: 1 / span 11;
+  }
+}
+
+/* Text + photo: big image (5:4, cols 1–8) with text at the bottom (cols 9–12).
+   Portrait variant: 562.5:1000 image in cols 1–5, text in cols 6–12. */
+.project-intro__media {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 50 / 40;
+  object-fit: cover;
+}
+
+.project-intro--portrait .project-intro__media {
+  aspect-ratio: 562.5 / 1000;
+  max-width: 554.67px; /* its size on the 1440px design */
+  object-fit: contain;
+}
+
+/* Figma fixes this section at 1088px on mobile, 1.77px under its content */
+@media (max-width: 1023.98px) {
+  .project-intro--portrait {
+    padding-bottom: calc(var(--grid-margin) - 1.77px);
+  }
+}
+
+.project-intro__text {
+  grid-column: 1 / -1;
+  color: var(--color-text);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: normal;
+}
+
+.project-intro__text p + p {
+  margin-top: 1lh;
+}
+
+.project-intro__text .project-intro__date {
+  margin-top: 0;
+}
+
+@media (min-width: 1024px) {
+  .project-intro__media {
+    grid-column: 1 / span 8;
+    grid-row: 1;
+  }
+
+  .project-intro__text {
+    grid-column: 9 / span 4;
+    grid-row: 1;
+    align-self: end;
+  }
+
+  .project-intro--portrait .project-intro__media {
+    grid-column: 1 / span 5;
+  }
+
+  .project-intro--portrait .project-intro__text {
+    grid-column: 6 / span 7;
+  }
+}
+
+/* Photo grid: 5:4 images (4 columns each) on desktop, stacked on mobile.
+   Tall variant: 4:5 images. */
+.project-photos__image {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 50 / 40;
+  object-fit: cover;
+}
+
+.project-photos--tall .project-photos__image {
+  aspect-ratio: 40 / 50;
+}
+
+@media (min-width: 768px) {
+  .project-photos__image {
+    grid-column: span 4;
+  }
+
+  /* Figma clips this section to 606px at 1440, 4.67px less than the grid */
+  .project-photos--tall {
+    padding-bottom: calc(var(--grid-margin) - 4.67px);
+  }
+}
+
+/* Link footer (Figma: Blocks / Link Footer + Link Wide) */
+.more-work__heading {
+  padding: var(--grid-gap);
+  color: #000; /* the design uses pure black here */
+  font-size: var(--fs-heading1);
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  max-width: var(--grid-max-width);
+  margin-inline: auto;
+}
+
+.more-work__link {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--grid-gap);
+  border-top: 1px solid var(--color-border);
+  /* Lines run edge to edge; the text stays inside the 1440px grid */
+  padding: var(--grid-margin) max(var(--grid-margin), calc((100% - var(--grid-max-width)) / 2 + var(--grid-margin)));
+  color: var(--color-text);
+  font-size: var(--fs-link-lg);
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.more-work__arrow {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.more-work__link:hover {
+  color: var(--color-hot-pink); /* Figma: Link Wide, State=Hover */
+}
+
+.more-work__link:focus-visible {
+  outline-offset: -4px;
 }
 
 /* ==========================================================================

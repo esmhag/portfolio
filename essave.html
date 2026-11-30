@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essave – Esmeralda Hagelberg</title>
+  <meta name="theme-color" content="#d42585">
+  <meta name="description" content="Essave – a fashion magazine and brand identity by Esmeralda Hagelberg and two classmates.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="top">
+    <div class="site-nav__inner">
+      <div class="site-nav__bar">
+        <a class="site-nav__brand" href="index.html">Esmeralda Hagelberg</a>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <svg class="site-nav__menu-icon" width="26.667" height="20" viewBox="0 0 18 13.5" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M0 .75h18M0 6.75h18M0 12.75h18"/>
+          </svg>
+          <span class="visually-hidden site-nav__open-text">Menu</span>
+          <svg class="site-nav__close-icon" width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M1 1l13 13M14 1L1 14"/>
+          </svg>
+          <span class="visually-hidden site-nav__close-text">Close menu</span>
+        </button>
+      </div>
+      <nav class="site-nav__menu" id="site-menu" aria-label="Main">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="index.html#projects">Projects</a></li>
+          <li><a class="site-nav__link" href="om-mig.html">About</a></li>
+          <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Header -->
+    <section class="project-header grid" aria-labelledby="page-heading">
+      <h1 class="project-header__title" id="page-heading">Essave</h1>
+      <p class="project-header__subtitle">Brand Identity &amp; Editorial Design</p>
+    </section>
+
+    <!-- Text + photo -->
+    <section class="project-intro grid" aria-label="About the project">
+      <img class="project-intro__media" src="assets/images/projekt/essave-tidning.jpg" alt="The printed Essave magazine on a rattan tray" width="907" height="725" fetchpriority="high">
+      <div class="project-intro__text">
+          <p>Essave is a fashion magazine created by me and two classmates as our final project at NTI.</p>
+          <p>We developed the brand and its visual identity, then created a complete magazine working with layout, copywriting, photography and graphic design. The finished magazine was professionally printed.</p>
+          <p class="project-intro__date">Created: Mars 2026</p>
+      </div>
+    </section>
+
+    <!-- Photo grid -->
+    <section class="project-photos grid" aria-label="More images from the project">
+      <img class="project-photos__image" src="assets/images/projekt/essave-uppslag.jpg" alt="An open Essave spread with the headline “Lace”" width="437" height="350" loading="lazy">
+      <img class="project-photos__image" src="assets/images/projekt/essave-logo.jpg" alt="The Essave logo in white on dark brown" width="437" height="350" loading="lazy">
+    </section>
+
+    <!-- More work -->
+    <nav class="more-work" aria-labelledby="more-work-heading">
+      <h2 class="more-work__heading" id="more-work-heading">More work:</h2>
+      <ul>
+      <li><a class="more-work__link" href="#" lang="sv"><span>Spår</span> <svg class="more-work__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a></li>
+      <li><a class="more-work__link" href="popular.html" lang="sv"><span>Populär</span> <svg class="more-work__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a></li>
+      <li><a class="more-work__link" href="aja-baja-cancer.html" lang="sv"><span>Aja Baja Cancer</span> <svg class="more-work__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <!-- Contact -->
+  <footer class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="contact__inner">
+      <h2 class="contact__heading" id="contact-heading">Contact me</h2>
+      <p class="contact__item contact__item--mail">
+        <a class="contact__mail" href="mailto:esmhag@gmail.com">esmhag@gmail.com</a>
+      </p>
+      <p class="contact__item contact__item--tel">
+        <a class="contact__tel" href="tel:+46708204211">070-820 42 11</a>
+      </p>
+      <ul class="contact__links">
+        <li class="contact__link-item contact__link-item--instagram">
+          <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+        <li class="contact__link-item contact__link-item--linkedin">
+          <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
