@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About – Esmeralda Hagelberg</title>
+  <meta name="theme-color" content="#d42585">
+  <meta name="description" content="About Esmeralda Hagelberg – education, likes and the programs she designs with.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="top">
+    <div class="site-nav__inner">
+      <div class="site-nav__bar">
+        <a class="site-nav__brand" href="index.html">Esmeralda Hagelberg</a>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <svg class="site-nav__menu-icon" width="26.667" height="20" viewBox="0 0 18 13.5" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M0 .75h18M0 6.75h18M0 12.75h18"/>
+          </svg>
+          <span class="visually-hidden site-nav__open-text">Menu</span>
+          <svg class="site-nav__close-icon" width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M1 1l13 13M14 1L1 14"/>
+          </svg>
+          <span class="visually-hidden site-nav__close-text">Close menu</span>
+        </button>
+      </div>
+      <nav class="site-nav__menu" id="site-menu" aria-label="Main">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="index.html#projects">Projects</a></li>
+          <li><a class="site-nav__link" href="om-mig.html" aria-current="page">About</a></li>
+          <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Header -->
+    <section class="page-intro grid" aria-labelledby="page-heading">
+      <h1 class="page-intro__heading" id="page-heading">Hi, I'm Esme!</h1>
+    </section>
+
+    <!-- Profile (Figma: Kompetenser) -->
+    <section class="profile grid" aria-label="About me">
+      <h2 class="profile__label profile__label--education">Education:</h2>
+      <ul class="profile__list profile__list--education">
+        <li>YRGO - Digital designer</li>
+        <li>NTI - <span lang="sv">Estetik och media</span></li>
+      </ul>
+
+      <h2 class="profile__label profile__label--likes">Likes:</h2>
+      <ul class="profile__list profile__list--likes">
+        <li>Baking</li>
+        <li>Crafting</li>
+        <li>Drawing</li>
+        <li>Pinterest</li>
+      </ul>
+
+      <h2 class="profile__label profile__label--programs">Programs:</h2>
+      <ul class="programs">
+        <li class="programs__row">
+          <ul class="programs__group">
+            <li><img class="programs__icon programs__icon--figma" src="assets/images/om-mig/icon-figma.png" alt="Figma" width="77" height="77"></li>
+            <li><img class="programs__icon" src="assets/images/om-mig/icon-photoshop.png" alt="Adobe Photoshop" width="64" height="64"></li>
+            <li><img class="programs__icon" src="assets/images/om-mig/icon-illustrator.png" alt="Adobe Illustrator" width="64" height="64"></li>
+          </ul>
+        </li>
+        <li class="programs__row programs__row--second">
+          <ul class="programs__group">
+            <li><img class="programs__icon programs__icon--indesign" src="assets/images/om-mig/icon-indesign.png" alt="Adobe InDesign" width="64" height="62"></li>
+            <li><img class="programs__icon" src="assets/images/om-mig/icon-after-effects.png" alt="Adobe After Effects" width="64" height="64"></li>
+          </ul>
+        </li>
+      </ul>
+
+      <picture class="profile__portrait">
+        <source media="(min-width: 768px)" srcset="assets/images/om-mig/portratt.jpg" width="522" height="653">
+        <img src="assets/images/om-mig/portratt-mobil.jpg" alt="Portrait of Esmeralda Hagelberg" width="230" height="288">
+      </picture>
+    </section>
+
+    <!-- Text Section -->
+    <section class="text-section grid" aria-label="Introduction">
+      <div class="text-section__body">
+        <p>I love creating things, whether it's experimenting with graphic and digital design, photography, illustration or exploring new ideas.</p>
+        <p>I'm especially drawn to colours, branding and the little details that bring a concept to life.</p>
+      </div>
+    </section>
+
+    <!-- Photo grid -->
+    <section class="photo-grid grid" aria-label="Photos">
+      <img class="photo-grid__image" src="assets/images/om-mig/foto-1.jpg" alt="Esme and a friend making faces on a boat" width="672" height="378" loading="lazy">
+      <img class="photo-grid__image" src="assets/images/om-mig/foto-2.jpg" alt="Selfie of Esme and a friend" width="672" height="378" loading="lazy">
+      <img class="photo-grid__image" src="assets/images/om-mig/foto-3.jpg" alt="Esme laughing with a friend" width="672" height="378" loading="lazy">
+      <img class="photo-grid__image" src="assets/images/om-mig/foto-4.jpg" alt="Esme in a sailor cap in front of a lilac bush" width="672" height="378" loading="lazy">
+    </section>
+  </main>
+
+  <!-- Contact -->
+  <footer class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="contact__inner">
+      <h2 class="contact__heading" id="contact-heading">Contact me</h2>
+      <p class="contact__item contact__item--mail">
+        <a class="contact__mail" href="mailto:esmhag@gmail.com">esmhag@gmail.com</a>
+      </p>
+      <p class="contact__item contact__item--tel">
+        <a class="contact__tel" href="tel:+46708204211">070-820 42 11</a>
+      </p>
+      <ul class="contact__links">
+        <li class="contact__link-item contact__link-item--instagram">
+          <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+        <li class="contact__link-item contact__link-item--linkedin">
+          <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

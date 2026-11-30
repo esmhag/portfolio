@@ -221,11 +221,12 @@ main:focus {
 
 /* ==========================================================================
    Hero (Figma: Blocks / Header)
-   Desktop 427px high: name (Subheading) / PORTFOLIO (Big heading, Anton) /
-   tagline (Subheading, bubble gum, 60px box).
-   Mobile 355px high: same order, plus a 100px empty row under the tagline.
-   The images are exported from Figma at exactly 1440×427 and 375×355 with
-   the overlays (bubble gum 20% + navy 40%) already baked in.
+   Desktop 659px high: "Portfolio" (Subheading) / ESMERALDA / HAGELBERG
+   (Big heading, Anton, cols 1–8) / tagline (Subheading, bubble gum, 60px box).
+   Mobile 429px high: same order; the tagline sits at the bottom of its 60px
+   box, followed by an empty 100px row.
+   The images are exported from Figma at exactly 1440×659 and 375×429 with
+   the overlays (navy 40% + bubble gum 20%) already baked in.
    ========================================================================== */
 
 .hero {
@@ -248,17 +249,17 @@ main:focus {
 }
 
 .hero__heading {
-  display: contents; /* name and PORTFOLIO sit directly in the grid */
+  display: contents; /* the two name lines sit directly in the grid */
 }
 
-.hero__name,
+.hero__kicker,
 .hero__title,
 .hero__tagline {
   grid-column: 1 / -1;
   align-self: start;
 }
 
-.hero__name,
+.hero__kicker,
 .hero__tagline {
   font-size: var(--fs-subheading);
   font-weight: 700;
@@ -266,6 +267,7 @@ main:focus {
 }
 
 .hero__title {
+  display: block;
   font-family: var(--font-display);
   font-size: var(--fs-big-heading);
   font-weight: 400;
@@ -275,6 +277,9 @@ main:focus {
 }
 
 .hero__tagline {
+  display: flex;
+  align-items: flex-end; /* mobile: bottom of the 60px box */
+  min-height: 60px;
   color: var(--color-bubble-gum);
   /* Mobile: the design has an empty 100px row (+16px gap) below */
   margin-bottom: calc(100px + var(--grid-gap));
@@ -286,14 +291,17 @@ main:focus {
     object-position: 100% 50%;
   }
 
-  .hero__name,
-  .hero__title,
-  .hero__tagline {
-    grid-column: 1 / span 7;
+  .hero__kicker {
+    grid-column: 1 / span 4;
+  }
+
+  .hero__title {
+    grid-column: 1 / span 8;
   }
 
   .hero__tagline {
-    min-height: 60px;
+    grid-column: 1 / span 7;
+    align-items: flex-start;
     margin-bottom: 0;
   }
 }
@@ -626,23 +634,30 @@ main:focus {
 
 /* ==========================================================================
    Contact (Figma: Blocks / Contact section)
-   Own grid: 10px gaps, no outer padding.
+   Hot pink background edge to edge, light text, 88px (desktop) / 48px
+   (mobile) padding top and bottom. Inner grid: 10px gaps, no side padding.
    Desktop (12 cols): CONTACT ME (230.4px box) / mail cols 5–8 / phone cols 5–8 /
                       Instagram + Linkedin spread across cols 4–9.
-   Mobile (6 cols):   CONTACT ME on two lines / mail and phone centred /
+   Mobile (6 cols):   CONTACT ME / mail and phone centred /
                       Instagram and Linkedin cols 2–5 on separate rows.
-   Every item has 10px padding. Link hover: hot pink (Figma: Link, State=Hover).
+   Every item has 10px padding. Link hover: bubble gum (hot pink would be
+   invisible on the pink background).
    ========================================================================== */
 
 .contact {
+  padding-block: var(--section-padding-y);
+  background-color: var(--color-hot-pink);
+  color: var(--color-light);
+  font-weight: 400;
+}
+
+.contact__inner {
   display: grid;
   grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
   gap: 10px;
   width: 100%;
   max-width: var(--grid-max-width);
   margin-inline: auto;
-  color: var(--color-text);
-  font-weight: 400;
 }
 
 .contact__heading {
@@ -702,7 +717,11 @@ main:focus {
 .contact__mail:hover,
 .contact__tel:hover,
 .contact__link:hover {
-  color: var(--color-hot-pink); /* Figma: Link, State=Hover */
+  color: var(--color-bubble-gum);
+}
+
+.contact :focus-visible {
+  outline-color: var(--color-light);
 }
 
 @media (min-width: 768px) {
@@ -725,6 +744,186 @@ main:focus {
 
   .contact__link-item {
     padding: 0;
+  }
+}
+
+/* ==========================================================================
+   About page (om-mig.html)
+   ========================================================================== */
+
+/* Header (Figma: Om mig / Header): HI, I'M ESME! in Anton, navy */
+.page-intro__heading {
+  grid-column: 1 / -1;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--fs-big-heading);
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Profile (Figma: Om mig / Kompetenser)
+   Mobile:  portrait (cols 2–5, 4:5) / Education: / list / Likes: / list /
+            Programs: / icons / empty 99.13px row.
+   Desktop: rows 50px · auto · auto · auto · 50px. Labels cols 1–3, content
+            from col 4, portrait 522.4×653 from col 8 across all rows. */
+.profile {
+  color: var(--color-text);
+}
+
+.profile__label {
+  grid-column: 1 / -1;
+  font-size: var(--fs-subheading);
+  font-weight: 700;
+  line-height: normal;
+}
+
+.profile__list {
+  grid-column: 1 / -1;
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: normal;
+}
+
+.profile__portrait {
+  grid-column: 2 / span 4;
+  grid-row: 1;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 40 / 50;
+}
+
+.profile__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.programs {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Mobile: the design ends with an empty 99.13px row */
+  margin-bottom: calc(99.13px + var(--grid-gap));
+}
+
+.programs__group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.programs__row--second .programs__group {
+  gap: 24px;
+  padding-left: 8px;
+}
+
+.programs__icon {
+  width: 64.09px;
+  height: 64.09px;
+}
+
+.programs__icon--figma {
+  width: 76.778px;
+  height: 76.778px;
+}
+
+.programs__icon--indesign {
+  height: 62.488px;
+}
+
+@media (min-width: 1024px) {
+  .profile {
+    grid-template-rows: 50px auto auto auto 50px;
+  }
+
+  .profile__label {
+    grid-column: 1 / span 3;
+    align-self: start;
+  }
+
+  .profile__label--education,
+  .profile__list--education {
+    grid-row: 2;
+  }
+
+  .profile__label--likes,
+  .profile__list--likes {
+    grid-row: 3;
+  }
+
+  .profile__label--programs,
+  .programs {
+    grid-row: 4;
+  }
+
+  .profile__list,
+  .programs {
+    grid-column: 4 / span 4;
+    align-self: start;
+  }
+
+  .profile__list--likes {
+    grid-column: 4 / span 3;
+  }
+
+  /* One row of five icons */
+  .programs {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 0;
+  }
+
+  .programs__row,
+  .programs__group {
+    display: contents;
+  }
+
+  .profile__portrait {
+    grid-column: 8 / span 5;
+    grid-row: 1 / span 5;
+    justify-self: start;
+    width: min(522.4px, 100%);
+    aspect-ratio: 522.4 / 653;
+  }
+}
+
+/* Text Section (Figma: Om mig / Text Section): body text, cols 2–11 */
+.text-section__body {
+  grid-column: 1 / -1;
+  color: var(--color-text);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: normal;
+}
+
+.text-section__body p + p {
+  margin-top: 1lh;
+}
+
+@media (min-width: 1024px) {
+  .text-section__body {
+    grid-column: 2 / span 10;
+  }
+}
+
+/* Photo grid (Figma: Om mig / Photo grid): 2×2 16:9 on desktop, stacked on
+   mobile (343×192 cards at 375px, as Figma clips them) */
+.photo-grid__image {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 343 / 192;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .photo-grid__image {
+    grid-column: span 6;
+    aspect-ratio: 1920 / 1080;
   }
 }
 

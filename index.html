@@ -40,7 +40,7 @@
       <nav class="site-nav__menu" id="site-menu" aria-label="Main">
         <ul class="site-nav__links">
           <li><a class="site-nav__link" href="#projects">Projects</a></li>
-          <li><a class="site-nav__link" href="#about">About</a></li>
+          <li><a class="site-nav__link" href="om-mig.html">About</a></li>
           <li><a class="site-nav__link" href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -51,13 +51,14 @@
     <!-- Hero -->
     <section class="hero" aria-label="Intro">
       <picture>
-        <source media="(min-width: 768px)" srcset="assets/images/hero-desktop.jpg" width="1440" height="427">
-        <img class="hero__image" src="assets/images/hero-mobile.jpg" alt="" width="375" height="355" fetchpriority="high">
+        <source media="(min-width: 768px)" srcset="assets/images/hero-desktop.jpg" width="1440" height="659">
+        <img class="hero__image" src="assets/images/hero-mobile.jpg" alt="" width="375" height="429" fetchpriority="high">
       </picture>
       <div class="hero__content grid">
+        <p class="hero__kicker">Portfolio</p>
         <h1 class="hero__heading">
-          <span class="hero__name">Esmeralda Hagelberg</span>
-          <span class="hero__title">Portfolio</span>
+          <span class="hero__title">Esmeralda</span>
+          <span class="hero__title">Hagelberg</span>
         </h1>
         <p class="hero__tagline">Digital Designer based in Gothenburg</p>
       </div>
@@ -116,7 +117,7 @@
             <p>I'm especially drawn to colours, branding and the little details that bring a concept to life.</p>
           </div>
         </div>
-        <a class="button about__button" href="#">
+        <a class="button about__button" href="om-mig.html">
           Read more
           <svg class="button__arrow" viewBox="0 0 46 24" aria-hidden="true"><path d="M1 12h43M33 1l11 11-11 11"/></svg>
         </a>
@@ -129,7 +130,7 @@
 
     <!-- Kompetenser -->
     <section class="skills grid" aria-labelledby="skills-heading">
-      <h2 class="skills__heading" id="skills-heading" lang="sv">Kompetenser</h2>
+      <h2 class="skills__heading" id="skills-heading">Qualifications</h2>
 
       <div class="skills__group skills__group--tools">
         <h3 class="skills__label">Tools</h3>
@@ -153,21 +154,23 @@
 
   <!-- Contact -->
   <footer class="contact" id="contact" aria-labelledby="contact-heading">
-    <h2 class="contact__heading" id="contact-heading">Contact me</h2>
-    <p class="contact__item contact__item--mail">
-      <a class="contact__mail" href="mailto:esmhag@gmail.com">esmhag@gmail.com</a>
-    </p>
-    <p class="contact__item contact__item--tel">
-      <a class="contact__tel" href="tel:+46708204211">070-820 42 11</a>
-    </p>
-    <ul class="contact__links">
-      <li class="contact__link-item contact__link-item--instagram">
-        <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </li>
-      <li class="contact__link-item contact__link-item--linkedin">
-        <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </li>
-    </ul>
+    <div class="contact__inner">
+      <h2 class="contact__heading" id="contact-heading">Contact me</h2>
+      <p class="contact__item contact__item--mail">
+        <a class="contact__mail" href="mailto:esmhag@gmail.com">esmhag@gmail.com</a>
+      </p>
+      <p class="contact__item contact__item--tel">
+        <a class="contact__tel" href="tel:+46708204211">070-820 42 11</a>
+      </p>
+      <ul class="contact__links">
+        <li class="contact__link-item contact__link-item--instagram">
+          <a class="contact__link" href="https://www.instagram.com/esmehagel/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+        <li class="contact__link-item contact__link-item--linkedin">
+          <a class="contact__link" href="https://www.linkedin.com/in/esmhag" target="_blank" rel="noopener">Linkedin<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>

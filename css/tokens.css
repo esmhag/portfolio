@@ -18,7 +18,7 @@
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* Font sizes (mobile 375 → desktop 1440) */
-  --fs-big-heading: clamp(88px, calc(88px + 112 * (100vw - 375px) / 1065), 200px);
+  --fs-big-heading: clamp(72px, calc(72px + 128 * (100vw - 375px) / 1065), 200px);
   --fs-link-lg: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
   --fs-big-text: clamp(32px, calc(32px + 16 * (100vw - 375px) / 1065), 48px);
   --fs-subheading: clamp(24px, calc(24px + 8 * (100vw - 375px) / 1065), 32px);
@@ -30,9 +30,10 @@
   --grid-margin: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
   --grid-gap: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
   --grid-max-width: 1440px;
+  --section-padding-y: clamp(48px, calc(48px + 40 * (100vw - 375px) / 1065), 88px); /* grid/padding */
 
-  /* Corners */
-  --radius: clamp(4px, calc(4px + 4 * (100vw - 375px) / 1065), 8px);
+  /* Corners (images have square corners since the November redesign) */
+  --radius: 0px;
   --radius-pill: 100px;
 
   /* Button */
@@ -48,9 +49,9 @@
 }
 
 /* Smaller than the 375px design: let the big Anton headings shrink with the
-   screen so PORTFOLIO still fits (88px at 375px = 23.4667vw). */
+   screen so the longest words still fit (72px at 375px = 19.2vw). */
 @media (max-width: 374.98px) {
   :root {
-    --fs-big-heading: 23.4667vw;
+    --fs-big-heading: 19.2vw;
   }
 }

@@ -46,7 +46,7 @@ assets/
 
 ## Steg (en commit per steg)
 
-Status: steg 1–9 klara. Steg 10 väntar på design i Figma.
+Status: steg 1–9 klara. Steg 10 pågår: Om mig klar, projektsidorna väntar på design. Sajten är redan publicerad på https://esmhag.github.io/portfolio/ och uppdateras vid varje push.
 
 1. **Grund & tokens** – mappstruktur, `index.html`-skelett med semantiska sektioner, reset, CSS-variabler, Google Fonts (Anton + Inter), exportera alla bilder och ikoner från Figma.
 2. **Navigation** – desktop-nav (namn vänster, Projects/About/Contact höger) och mobil-nav med "Meny" → öppen panel + `menu.js`. Länkarnas hover-läge enligt komponenten *Link*.
@@ -62,4 +62,4 @@ Status: steg 1–9 klara. Steg 10 väntar på design i Figma.
 
 ## Öppna punkter
 
-- Undersidorna (Om mig + fyra projekt) är tomma i Figma – steg 10 startar när de är designade.
+- Projektsidorna (Spår, Populär, Aja baja Cancer, Essave) är tomma i Figma – byggs när de är designade.
