@@ -63,4 +63,3 @@ Status: steg 1–9 klara. Steg 10 pågår: Om mig, Populär, Aja Baja Cancer och
 ## Öppna punkter
 
 - Spår är inte designad än – länkarna till den pekar på # tills dess.
-- Populär har platshållartext (lorem ipsum) och underrubriken "Arbetet" – byts när riktig text finns.

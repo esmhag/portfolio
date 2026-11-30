@@ -975,6 +975,19 @@ main:focus {
   object-fit: contain;
 }
 
+/* Inter renders ~2px wider in browsers than in Figma; give the mobile text
+   2px of the gutter so lines wrap where Figma wraps them. */
+@media (max-width: 1023.98px) {
+  .project-intro__text {
+    margin-right: -2px;
+  }
+
+  /* Figma fixes Populär's section at 554px, 8.4px under its content */
+  .project-intro--short {
+    padding-bottom: calc(var(--grid-margin) - 8.4px);
+  }
+}
+
 /* Figma fixes this section at 1088px on mobile, 1.77px under its content */
 @media (max-width: 1023.98px) {
   .project-intro--portrait {
