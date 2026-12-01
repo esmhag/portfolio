@@ -311,7 +311,7 @@ main:focus {
    Desktop: heading / 16:9 full width / two 4:5 side by side / 16:9 full width.
             Hover ("16:9 hover"): navy 40% overlay with "Projektnamn →"
             centred, Link L, text/light, 20px gap between text and arrow.
-   Mobile:  heading / Spår 16:9 / Populär 4:5 / Aja Baja Cancer 4:5 / Essave 16:9,
+   Mobile:  heading / Populär 4:5 / Aja Baja Cancer 4:5 / Essave 16:9 (Spår removed),
             stacked, each with
             its name below ("Text projekt", mobile variant): Link S, navy,
             10px padding, 20px gap to the arrow, 16px below the image.

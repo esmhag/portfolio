@@ -13,7 +13,7 @@ Två designer finns: **desktop 1440px** och **mobil 375px**. Mellan dem skalar l
 | Repo | Skapas lokalt nu, pushas till GitHub när kontot är kopplat. |
 | Mobilmeny | Följer Figma-komponenten *Navigation / Mobile / Open=True* (rosa panel, stora länkar, X-ikon). |
 | Innehållsskillnader | Samma innehåll på båda: Education, Indesign (ingen After Effects), Instagram + Linkedin – nu även uppdaterat i Figma. |
-| Projektkort (uppifrån) | Spår, Populär, Aja Baja Cancer, Essave – namnet visas i hover-läget (desktop) och under bilden (mobil). |
+| Projektkort (uppifrån) | Populär, Aja Baja Cancer, Essave (Spår borttagen) – namnet visas i hover-läget (desktop) och under bilden (mobil). |
 | Bilder på mobil | Exakt som mobil-Figma: trappbilden fyra gånger. |
 | Menyns logik | Liten JavaScript-fil (aria-expanded, Esc stänger). |
 | Bredare än 1440px | Innehållet stannar vid 1440px och centreras, bakgrunder går kant i kant. |
@@ -46,7 +46,7 @@ assets/
 
 ## Steg (en commit per steg)
 
-Status: steg 1–9 klara. Steg 10 pågår: Om mig, Populär, Aja Baja Cancer och Essave klara; Spår väntar på design. Sajten är redan publicerad på https://esmhag.github.io/portfolio/ och uppdateras vid varje push.
+Status: steg 1–9 klara. Steg 10 klart: Om mig, Populär, Aja Baja Cancer och Essave. Spår är borttagen från sajten tills vidare. Sajten är redan publicerad på https://esmhag.github.io/portfolio/ och uppdateras vid varje push.
 
 1. **Grund & tokens** – mappstruktur, `index.html`-skelett med semantiska sektioner, reset, CSS-variabler, Google Fonts (Anton + Inter), exportera alla bilder och ikoner från Figma.
 2. **Navigation** – desktop-nav (namn vänster, Projects/About/Contact höger) och mobil-nav med "Meny" → öppen panel + `menu.js`. Länkarnas hover-läge enligt komponenten *Link*.
@@ -62,4 +62,4 @@ Status: steg 1–9 klara. Steg 10 pågår: Om mig, Populär, Aja Baja Cancer och
 
 ## Öppna punkter
 
-- Spår är inte designad än – länkarna till den pekar på # tills dess.
+- Spår är borttagen från startsidan och More work-listorna (Figma har den kvar). Läggs tillbaka när sidan är designad.
